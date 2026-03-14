@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+.cache/
+
+# Hardhat artifacts (generated — don't commit)
+blockchain/artifacts/
+blockchain/cache/
+blockchain/deployed.json
+
+# Uploads (runtime data — never commit)
+uploads/
+
+# Environment
+.env
+*.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# OCR model cache (large — download on first run)
+.EasyOCR/
